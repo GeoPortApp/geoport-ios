@@ -84,7 +84,7 @@ GeoPort is available as two distinct editions under the [GeoPortApp](https://git
 | :--- | :--- | :--- |
 | **Runs On** | macOS, Windows & Linux | Directly on iPhone & iPad (iOS 17 – iOS 26+) |
 | **Computer Needed During Use?** | Yes (USB or same-network Wi-Fi) | **No** — 100% untethered after initial pairing |
-| **License & Source** | Free & Open Source (MIT) | Closed Source — **Free Tier** included + optional Pro Pass |
+| **Pricing & Model** | Free & Open Source (MIT) | **Free Tier** included + optional Pro Pass |
 | **Best For** | Desk-based QA, multi-device labs & open-source contributors | Everyday untethered mobility, field testing & travel |
 
 ---
@@ -110,9 +110,20 @@ GeoPort for iOS is currently in **final pre-launch beta** ahead of public SideSt
 
 ---
 
+## Open Source Foundations & Acknowledgements
+
+GeoPort grows alongside the open-source iOS developer tooling community and builds upon several great open-source projects:
+
+- [**GeoPort Desktop**](https://github.com/GeoPortApp/geoport-desktop) *(MIT)* — Our open-source location simulation suite for macOS, Windows, and Linux.
+- [**`idevice`**](https://github.com/jkcoxson/idevice) by Jackson Coxson *(MIT)* — Rust implementation of Apple `CoreDevice`, `RPPairing`, DVT `LocationSimulation`, and userspace TCP (`jktcp`).
+- [**LocalDevVPN**](https://apps.apple.com/app/localdevvpn/id6755608044) — App Store local loopback companion for SideStore and free Apple ID setups.
+- Core Rust ecosystem libraries including `tokio`, `ring`, `plist`, and `serde`.
+
+---
+
 ## Feedback, Bug Reports & Support
 
-Because **GeoPort for iOS** is a standalone closed-source build, this repository serves as the official home for iOS documentation, release notes, and issue tracking:
+This repository is the official home for **GeoPort for iOS** release notes, setup documentation, and community issue tracking:
 
 - **Bug Reports & Feature Requests:** Open an issue in [**Issues**](https://github.com/GeoPortApp/geoport-ios/issues)
 - **Setup & Pairing Help:** Check the [**iOS Setup Guide**](https://geoport.me/guide.html)

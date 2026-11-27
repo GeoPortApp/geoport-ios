@@ -1,9 +1,6 @@
-Copyright (c) GeoPort (https://geoport.me). All rights reserved.
+Copyright (c) 2026 GeoPort (https://geoport.me)
 
-GeoPort for iOS is proprietary software. No part of the GeoPort for iOS application binary,
-compiled frameworks, or associated proprietary assets may be decompiled, reverse-engineered,
-modified, redistributed, or resold without prior written permission from GeoPort.
+This repository hosts official documentation, release announcements, and community issue tracking for GeoPort for iOS.
 
-Looking for the open-source desktop edition for macOS, Windows, and Linux?
-GeoPort Desktop remains open-source under the MIT License at:
+GeoPort Desktop (macOS, Windows & Linux) is open-source under the MIT License at:
 https://github.com/GeoPortApp/geoport-desktop
