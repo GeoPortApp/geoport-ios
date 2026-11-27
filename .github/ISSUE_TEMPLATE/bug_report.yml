@@ -1,0 +1,38 @@
+name: iOS Bug Report
+description: Report a bug or pairing issue in GeoPort for iOS
+title: "[Bug]: "
+labels: ["bug", "ios"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **GeoPort for iOS**! Please include your iOS version and app build number (visible in **Settings & About**).
+  - type: input
+    id: ios_version
+    attributes:
+      label: iOS / iPadOS Version & Device Model
+      placeholder: "e.g. iPhone 16 Pro — iOS 18.4 (or iOS 26.0)"
+    validations:
+      required: true
+  - type: input
+    id: app_build
+    attributes:
+      label: GeoPort iOS Version & Build
+      placeholder: "e.g. v5.1 (Build 530) — SideStore or Self-Contained"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe what you expected to happen and what actually occurred.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open GeoPort for iOS
+        2. Connect LocalDevVPN / Loopback
+        3. Tap Update Location...

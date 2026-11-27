@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: iOS Setup & Pairing Guide
+    url: https://geoport.me/guide.html
+    about: Step-by-step instructions for SideStore, LocalDevVPN, and pairing files
+  - name: GeoPort Desktop (macOS / Windows / Linux Issues)
+    url: https://github.com/GeoPortApp/geoport-desktop/issues
+    about: Open issues for the open-source desktop edition in geoport-desktop
+  - name: Billing & License Support
+    url: mailto:support@geoport.me
+    about: Email support@geoport.me for private license or order assistance
