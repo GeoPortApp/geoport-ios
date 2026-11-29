@@ -25,19 +25,19 @@ GeoPort Untethered iOS brings full GPS location simulation directly to your iPho
 
 | Teleport & Spatial Map HUD | Multi-Waypoint & Street Routes |
 |---|---|
-| ![Teleport Map](https://geoport.me/images/screenshots/app-teleport.png) | ![Route Playback](https://geoport.me/images/screenshots/app-route.png) |
+| ![Teleport Map](https://geoport.me/images/screenshots/framed/app-teleport.png) | ![Route Playback](https://geoport.me/images/screenshots/framed/app-route.png) |
 
 | Light Mode & Glass HUD | 10 Built-In Languages |
 |---|---|
-| ![Light Mode HUD](https://geoport.me/images/screenshots/app-light-mode.png) | ![10 Built-In Languages](https://geoport.me/images/screenshots/app-languages.png) |
+| ![Light Mode HUD](https://geoport.me/images/screenshots/framed/app-light-mode.png) | ![10 Built-In Languages](https://geoport.me/images/screenshots/framed/app-languages.png) |
 
 | Settings, Icons & Themes | PRO Unrestricted & Pass |
 |---|---|
-| ![Settings & Icons](https://geoport.me/images/screenshots/app-settings.png) | ![PRO Upgrade](https://geoport.me/images/screenshots/app-pro-upgrade.png) |
+| ![Settings & Icons](https://geoport.me/images/screenshots/framed/app-settings.png) | ![PRO Upgrade](https://geoport.me/images/screenshots/framed/app-pro-upgrade.png) |
 
 | Australia Fuel Overlay |
 |---|
-| ![Fuel Mode](https://geoport.me/images/screenshots/app-fuel.png) |
+| ![Fuel Mode](https://geoport.me/images/screenshots/framed/app-fuel.png) |
 
 ---
 
