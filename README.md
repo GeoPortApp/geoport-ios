@@ -25,7 +25,7 @@
 
 ---
 
-## ✨ Key Capabilities (v5.1 Build 537 GA)
+## ✨ Key Capabilities (v5.1 Build 538 GA)
 
 - **📱 Untethered On-Device CoreDevice Engine:** Built natively in SwiftUI + Rust (`CoreDevice` / userspace TCP-IPv6 RSD). Complete a one-time setup with **SideStore** (or **iLoader**) + free **LocalDevVPN** (`10.7.0.1`) using any **$0 free Apple ID** — then teleport, nudge with the compass D-pad, and run routes anywhere with zero PC or USB cable attached.
 - **🌍 20 Built-In Languages:** Switch GeoPort instantly right inside *Settings › Language* across **System Default, English, Español, Português, Français, Deutsch, Italiano, Nederlands, Polski, Русский, Türkçe, العربية, हिन्दी, ไทย, Tiếng Việt, Bahasa Indonesia, Bahasa Melayu, 日本語, 한국어, 简体中文, and 繁體中文**.
@@ -71,3 +71,8 @@ Prefer simulating over Wi-Fi or USB from **macOS, Windows, or Ubuntu Linux**? Ch
 - **iOS GPX Route Simulator Guide:** [geoport.me/gpx-route-simulator.html](https://geoport.me/gpx-route-simulator.html)
 - **GeoPort vs Tethered Changers (2026 Comparison):** [geoport.me/compare.html](https://geoport.me/compare.html)
 - **Discord Community:** [discord.gg/genRca55Nb](https://discord.gg/genRca55Nb)
+
+
+| 65° 3D Skyline & Route Chase-Cam | Speed Units (km/h & mph) + GCJ-02 |
+|---|---|
+| ![3D Map Skyline](https://geoport.me/images/screenshots/framed/app-3d-map.png) | ![3D & Speed Settings](https://geoport.me/images/screenshots/framed/app-map-settings.png) |
