@@ -17,15 +17,15 @@
 
 **Change your GPS location anywhere directly on your iPhone & iPad (iOS 17 – iOS 27+) — no jailbreak, and no computer attached once installed.**
 
-> 🚀 **3 Easy Ways to Install (v5.1 Build 541 Live Now):**
-> 1. **Preferred — Install via GeoPort Desktop v5.2 (USB or WiFi):** Download free [GeoPort Desktop](https://geoport.me) (Windows, macOS & Linux) and click **Install GeoPort iOS** — signs with your free Apple ID & pushes your pair record automatically!
+> 🚀 **3 Easy Ways to Install (v5.1 Build 542 Live Now):**
+> 1. **Preferred — Install via GeoPort Desktop v5.2.1 (USB or WiFi):** Download free [GeoPort Desktop](https://geoport.me) (Windows, macOS & Linux) and click **Install GeoPort iOS** — signs with your free Apple ID & pushes your pair record automatically!
 > 2. **1-Tap Add to SideStore:** `sidestore://source?url=https://geoport.me/source.json`
 > 3. **Direct `.IPA` Download:** [Latest Public Release](https://github.com/GeoPortApp/geoport-ios/releases/latest) · [geoport.me/ios.html](https://geoport.me/ios.html?utm_source=github&utm_medium=readme&utm_campaign=ios_repo#download)
 > - **Visual Setup Guide:** [geoport.me/guide.html](https://geoport.me/guide.html) · **GPX Route Guide:** [geoport.me/gpx-route-simulator.html](https://geoport.me/gpx-route-simulator.html)
 
 ---
 
-## ✨ Key Features (v5.1 Build 541)
+## ✨ Key Features (v5.1 Build 542)
 
 - **📱 Untethered Pocket GPS Control:** Drop a pin anywhere on the 3D map, nudge your live location with the on-screen compass D-pad, or walk/drive custom routes with no computer or cable attached.
 - **🌍 20 Built-In Languages:** Switch languages anytime inside *Settings › Language* (**English, Español, Português, Français, Deutsch, Italiano, Nederlands, Polski, Русский, Türkçe, العربية, हिन्दी, ไทย, Tiếng Việt, Bahasa Indonesia, Bahasa Melayu, 日本語, 한국어, 简体中文, and 繁體中文**).
