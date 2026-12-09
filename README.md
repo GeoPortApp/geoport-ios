@@ -1,67 +1,74 @@
-# GeoPort for iOS — Untethered iPhone & iPad GPS Location Simulator 🌍
+# GeoPort for iOS `v5.2` — Untethered iPhone & iPad GPS Location Simulator 🌍
 
 <p align="center">
   <a href="https://geoport.me/ios.html?utm_source=github&utm_medium=readme&utm_campaign=ios_repo#download">
-    <img src="https://img.shields.io/badge/General%20Availability%20(GA)-v5.1%20Live%20Now-14b8a6?style=for-the-badge&logo=apple&logoColor=white" alt="GeoPort for iOS GA Live Now">
+    <img src="https://img.shields.io/badge/General%20Availability%20(GA)-v5.2%20(Build%20001)%20Live-14b8a6?style=for-the-badge&logo=apple&logoColor=white" alt="GeoPort for iOS v5.2 GA Live Now">
   </a>
   <a href="https://github.com/GeoPortApp/geoport-ios/releases/latest">
     <img src="https://img.shields.io/github/v/release/GeoPortApp/geoport-ios?style=for-the-badge&label=Latest%20IPA&color=0ea5e9" alt="Latest Public IPA Release">
   </a>
+  <a href="https://geoport.me/whats-new.html">
+    <img src="https://img.shields.io/badge/What's%20New-v5.2%20Feature%20Tour-10b981?style=for-the-badge" alt="What's New in v5.2">
+  </a>
   <a href="https://geoport.me/guide.html">
-    <img src="https://img.shields.io/badge/Setup-Visual%20Guide-38bdf8?style=for-the-badge" alt="Visual Setup Guide">
+    <img src="https://img.shields.io/badge/Setup-4--Step%20Visual%20Guide-38bdf8?style=for-the-badge" alt="Visual Setup Guide">
   </a>
   <a href="https://discord.gg/genRca55Nb">
     <img src="https://img.shields.io/badge/Discord-Community-5865F2?logo=discord&logoColor=white&style=for-the-badge" alt="Discord Community">
   </a>
 </p>
 
-**Change your GPS location anywhere directly on your iPhone & iPad (iOS 17 – iOS 27+) — no jailbreak, and no computer attached once installed.**
+**Change your GPS location anywhere directly on your iPhone & iPad (iOS 17 – iOS 27+) — zero jailbreak, and no computer attached once installed.**
 
-> 🚀 **3 Easy Ways to Install (v5.1 Build 546 Live Now):**
-> 1. **Preferred — Install via GeoPort Desktop v5.2.3 (USB or WiFi):** Download free [GeoPort Desktop](https://geoport.me) (Windows, macOS & Linux) and click **Install GeoPort iOS** — signs with your free Apple ID & pushes your pair record automatically!
+> 🚀 **3 Easy Ways to Install (`v5.2 Build 001` Live Now):**
+> 1. **Preferred — Install via Free GeoPort Desktop `v5.3` (USB or WiFi):** Download free [**GeoPort Desktop**](https://geoport.me) ([GitHub Releases — Windows, macOS & Linux](https://github.com/GeoPortApp/geoport-desktop/releases/latest)) and click **Install GeoPort iOS** — signs with any `$0` free Apple ID & pushes your pair record automatically!
 > 2. **1-Tap Add to SideStore:** `sidestore://source?url=https://geoport.me/source.json`
-> 3. **Direct `.IPA` Download:** [Latest Public Release](https://github.com/GeoPortApp/geoport-ios/releases/latest) · [geoport.me/ios.html](https://geoport.me/ios.html?utm_source=github&utm_medium=readme&utm_campaign=ios_repo#download)
-> - **Visual Setup Guide:** [geoport.me/guide.html](https://geoport.me/guide.html) · **GPX Route Guide:** [geoport.me/gpx-route-simulator.html](https://geoport.me/gpx-route-simulator.html)
+> 3. **Direct `.IPA` Download:** [**Latest Public Release (`GeoPort-iOS-SideStore-v5.2-b001.ipa`)**](https://github.com/GeoPortApp/geoport-ios/releases/latest) · [**geoport.me/ios.html**](https://geoport.me/ios.html?utm_source=github&utm_medium=readme&utm_campaign=ios_repo#download)
+> - **✨ Visual Feature Tour:** [geoport.me/whats-new.html](https://geoport.me/whats-new.html) · **🌍 112 Global Hotspots:** [geoport.me/hotspots.html](https://geoport.me/hotspots.html) · **📖 4-Step Setup Guide:** [geoport.me/guide.html](https://geoport.me/guide.html) · **🗺️ GPX Route Guide:** [geoport.me/gpx-route-simulator.html](https://geoport.me/gpx-route-simulator.html)
 
 ---
 
-## ✨ Key Features (v5.1 Build 546)
+## 🚀 What's New in GeoPort for iOS `v5.2 (Build 001)`
 
-- **📱 Untethered Pocket GPS Control:** Drop a pin anywhere on the 3D map, nudge your live location with the on-screen compass D-pad, or walk/drive custom routes with no computer or cable attached.
-- **🌍 20 Built-In Languages:** Switch languages anytime inside *Settings › Language* (**English, Español, Português, Français, Deutsch, Italiano, Nederlands, Polski, Русский, Türkçe, العربية, हिन्दी, ไทย, Tiếng Việt, Bahasa Indonesia, Bahasa Melayu, 日本語, 한국어, 简体中文, and 繁體中文**).
-- **🏎️ `km/h` & `mph` Speeds (Up to 500 km/h / 310 mph):** Switch between metric and imperial units and customize your min/max route speed slider.
-- **🗺️ Street Routes & GPX Player:** Tap multiple stops on the map to snap paths to real **Walk, Bike, or Drive** streets, or import `.gpx` files from the iOS *Files* app.
-- **⛽ Extra Built-In Tools:** 3D buildings & route heading follow-cam, lock-screen location hold, 3 switchable Home Screen icons, live Australian Fuel Price stations, and automatic Mainland China `GCJ-02` map alignment.
+- **🎨 Lighter Slate-Navy Look + 14 Curated Color Themes:** Easier-on-the-eyes **Slate-Navy** default surface with crisp contrast outdoors and at night — plus **13 additional handcrafted themes** (*Emerald Aurora, Cyberpunk, Sunset Amber, Amethyst, Crimson Ops, Ocean Reef, Titanium Gold, Midnight OLED, Soft Slate, Warm Latte, Sakura Blush, Matcha Sage,* and *Pure Light*) switchable live in *Settings › Appearance & App Icon*.
+- **🕹️ Look-Before-You-Leap Joystick Panning:** Moving the on-screen joystick smoothly pans your target pin across the map and previews exact jump distance & travel time **without changing your live GPS until you tap Teleport** (prefer instant live joystick walking? Toggle *Auto-Spoof When Moving Joystick* back on anytime).
+- **⏱️ Adjustable Smart Travel Cooldown:** Built-in realistic travel pacing calculator with plain-English distance tiers, **Advisory / Warn First / Off** modes, a **0.5×–1.5× safety buffer multiplier**, and instant **`-5m` / `+5m` / `+15m` / `+30m` / `+60m` / `+120m` / `Clear`** quick-adjust pills right from Settings or the live map badge.
+- **🌍 112 Global Landmarks & Elite Gamer Hubs (+ Expandable Full-Page Lists):** Expanded from 44 to **112 hand-picked destinations** across 9 global categories (Tokyo Shibuya & Akihabara, Zaragoza, Pier 39, Central Park, Sydney Circular Quay, Seoul Gangnam, São Paulo Ibirapuera & more). Tap the **112 Global Hotspots**, **Saved Places**, or **Recent Jumps** Bento tiles in *Settings › Map Locations & Global Hotspots* to expand full-page searchable lists with 1-tap **Pin on Map** or **Auto-Walk Loop**.
+- **🧭 Streamlined iPhone Settings Menu & Instant Smart Search:** Clean single-hub iPhone Settings layout (lighter app binary, zero tab clutter), promoted top-level **Map Locations & Global Hotspots**, and multi-word smart keyword search (*"hotspot"*, *"cooldown"*, *"joystick"*, *"fuel"*, *"theme"*).
+- **⛽ Region-Smart Australian Fuel Finder (Clean Unstacked Map Pills):** Dedicated *Australian Fuel Finder* menu with fuel-type (*U91, P95, P98, E10, Diesel, LPG*) and state filters, intelligent zoom-aware spatial de-stacking so price pills never overlap, and region-smart defaults (**Auto-ON** in Australia, **Auto-OFF** everywhere else unless toggled on).
+- **📲 Seamless 1-Tap On-Device Updates, Wireless 7-Day Refresh, Street/GPX Routes (`km/h` & `mph` up to `500 km/h` / `310 mph`) & 20 Built-In Languages.**
+
+---
+
+## 📸 GeoPort iOS `v5.2` Visual Tour
+
+| Lighter Slate-Navy HUD & Preview-First Joystick | 14 Handcrafted Color Themes (Dark, Slate & Light) |
+| :---: | :---: |
+| <img src="https://geoport.me/images/screenshots/v52/v52-slate-hud.png" width="360" alt="Slate-Navy Spatial Map HUD"/> | <img src="https://geoport.me/images/screenshots/v52/v52-themes.png" width="360" alt="14 Modern Color Themes"/> |
+| **Easier-on-the-eyes Slate-Navy map** + preview target pin before teleporting | **14 instant themes** across Dark, Slate & Daylight palettes |
+
+| 112 Global Hotspots & Expandable Pin / Loop Lists | Adjustable Smart Travel Cooldown |
+| :---: | :---: |
+| <img src="https://geoport.me/images/screenshots/v52/v52-hotspots-100.png" width="360" alt="112 Global Hotspots & Expandable Lists"/> | <img src="https://geoport.me/images/screenshots/v52/v52-cooldown.png" width="360" alt="Adjustable Smart Travel Cooldown"/> |
+| **112 World Landmarks & Gamer Hubs** — expand full lists to **Pin** or **Auto-Walk Loop** | **Fine-tune travel timers** (`-5m` to `+120m` & `0.5×–1.5×` buffer) |
+
+| Streamlined iPhone Settings Hub & Smart Search | Cyberpunk High-Contrast Theme |
+| :---: | :---: |
+| <img src="https://geoport.me/images/screenshots/v52/v52-settings-hub.png" width="360" alt="Streamlined iPhone Settings Hub"/> | <img src="https://geoport.me/images/screenshots/v52/v52-theme-cyber.png" width="360" alt="Cyberpunk Theme"/> |
+| **Clean iPhone Menu Hub** with instant multi-word keyword search | **Bold neon accents** — one of 14 built-in themes |
+
+| Region-Smart Australian Fuel Finder (Unstacked Price Pills) | GeoPort Desktop `v5.3` Direct iOS Installer |
+| :---: | :---: |
+| <img src="https://geoport.me/images/screenshots/v52/v52-fuel.png" width="360" alt="Australian Fuel Finder Unstacked Pills"/> | <img src="https://geoport.me/images/guide/desktop-ios-1-signin-install.png" width="360" alt="GeoPort Desktop Direct iOS Installer"/> |
+| **Zero overlapping map pills** + fuel-type/state filters (`AU` = Auto-ON) | **Install & pair over USB or WiFi** from Windows, macOS & Linux |
 
 ---
 
 ## 💳 Free Tier & Optional PRO Passes
 
-- **Free Tier (`$0.00 USD`):** Test pairing, teleportation, and street routes on your iPhone first at $0 cost.
-- **Optional GeoPort PRO Passes** *(one-time pass by default — no automatic recurring charge unless optional Auto-Renew is toggled on)*:
-  - **12-Month PRO License — `$9.99 USD`** *(up to **2 personal iOS devices** with self-service email claim & slot transfers)*
-  - **30-Day PRO Pass — `$3.99 USD`** *(1 iOS device)*
-  - **24-Hour Day Pass — `$1.49 USD`** *(1 iOS device)*
-
----
-
-## 📸 Screenshots
-
-
-| 1-Tap On-Device App Updates | Effortless 7-Day Wireless Refresh |
-| :---: | :---: |
-| <img src="https://geoport.me/images/screenshots/framed/app-on-device-update.png" width="300" alt="On-Device App Update"/> | <img src="https://geoport.me/images/screenshots/framed/app-on-device-refresh.png" width="300" alt="7-Day Wireless Refresh"/> |
-| **Upgrade right inside GeoPort** — keeps all saved places, routes & PRO pass | **Stay refreshed over Wi-Fi** — automatic top-ups & friendly reminders |
-
-
-| Teleport & 3D Map | Street Routes & GPX |
-|---|---|
-| ![Teleport Map](https://geoport.me/images/screenshots/framed/app-teleport.png) | ![Route Playback](https://geoport.me/images/screenshots/framed/app-route.png) |
-
-| Crisp Light Mode | 20 Built-In Languages |
-|---|---|
-| ![Light Mode](https://geoport.me/images/screenshots/framed/app-light-mode.png) | ![20 Built-In Languages](https://geoport.me/images/screenshots/framed/app-languages.png) |
-
-| 3D Map Settings | GeoPort PRO |
-|---|---|
-| ![3D Map Settings](https://geoport.me/images/screenshots/framed/app-map-settings.png) | ![PRO Upgrade](https://geoport.me/images/screenshots/framed/app-pro-upgrade.png) |
+- **Free Tier (`$0.00 USD`):** Every core teleportation, pairing, and street-routing capability works on the Free Tier so you can verify everything on your iPhone first at `$0` cost.
+- **Optional GeoPort PRO Passes** *(one-time pass by default — zero automatic recurring billing unless optional Auto-Renew is explicitly toggled on)*:
+  - **12-Month PRO License** *(up to **2 personal iOS devices** with self-service email claim & device slot transfers)*
+  - **30-Day PRO Pass** *(1 iOS device)*
+  - **24-Hour Day Pass** *(1 iOS device)*
+  - 👉 **View live pass options & self-service key restore:** [**geoport.me/ios.html#pro**](https://geoport.me/ios.html?utm_source=github&utm_medium=readme&utm_campaign=ios_repo#pro)
