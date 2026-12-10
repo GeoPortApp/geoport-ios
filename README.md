@@ -20,15 +20,15 @@
 
 **Change your GPS location anywhere directly on your iPhone & iPad (iOS 17 – iOS 27+) — zero jailbreak, and no computer attached once installed.**
 
-> 🚀 **3 Easy Ways to Install (`v5.2 Build 001` Live Now):**
+> 🚀 **3 Easy Ways to Install (`v5.2 Build 002` Live Now):**
 > 1. **Preferred — Install via Free GeoPort Desktop `v5.3` (USB or WiFi):** Download free [**GeoPort Desktop**](https://geoport.me) ([GitHub Releases — Windows, macOS & Linux](https://github.com/GeoPortApp/geoport-desktop/releases/latest)) and click **Install GeoPort iOS** — signs with any `$0` free Apple ID & pushes your pair record automatically!
 > 2. **1-Tap Add to SideStore:** `sidestore://source?url=https://geoport.me/source.json`
-> 3. **Direct `.IPA` Download:** [**Latest Public Release (`GeoPort-iOS-SideStore-v5.2-b001.ipa`)**](https://github.com/GeoPortApp/geoport-ios/releases/latest) · [**geoport.me/ios.html**](https://geoport.me/ios.html?utm_source=github&utm_medium=readme&utm_campaign=ios_repo#download)
+> 3. **Direct `.IPA` Download:** [**Latest Public Release (`GeoPort-iOS-SideStore-v5.2-b002.ipa`)**](https://github.com/GeoPortApp/geoport-ios/releases/latest) · [**geoport.me/ios.html**](https://geoport.me/ios.html?utm_source=github&utm_medium=readme&utm_campaign=ios_repo#download)
 > - **✨ Visual Feature Tour:** [geoport.me/whats-new.html](https://geoport.me/whats-new.html) · **🌍 112 Global Hotspots:** [geoport.me/hotspots.html](https://geoport.me/hotspots.html) · **📖 4-Step Setup Guide:** [geoport.me/guide.html](https://geoport.me/guide.html) · **🗺️ GPX Route Guide:** [geoport.me/gpx-route-simulator.html](https://geoport.me/gpx-route-simulator.html)
 
 ---
 
-## 🚀 What's New in GeoPort for iOS `v5.2 (Build 001)`
+## 🚀 What's New in GeoPort for iOS `v5.2 (Build 002)`
 
 - **🎨 Lighter Slate-Navy Look + 14 Curated Color Themes:** Easier-on-the-eyes **Slate-Navy** default surface with crisp contrast outdoors and at night — plus **13 additional handcrafted themes** (*Emerald Aurora, Cyberpunk, Sunset Amber, Amethyst, Crimson Ops, Ocean Reef, Titanium Gold, Midnight OLED, Soft Slate, Warm Latte, Sakura Blush, Matcha Sage,* and *Pure Light*) switchable live in *Settings › Appearance & App Icon*.
 - **🕹️ Look-Before-You-Leap Joystick Panning:** Moving the on-screen joystick smoothly pans your target pin across the map and previews exact jump distance & travel time **without changing your live GPS until you tap Teleport** (prefer instant live joystick walking? Toggle *Auto-Spoof When Moving Joystick* back on anytime).
@@ -60,6 +60,10 @@
 | Region-Smart Australian Fuel Finder (Unstacked Price Pills) | GeoPort Desktop `v5.3` Direct iOS Installer |
 | :---: | :---: |
 | <img src="https://geoport.me/images/screenshots/v52/v52-fuel.png" width="360" alt="Australian Fuel Finder Unstacked Pills"/> | <img src="https://geoport.me/images/guide/desktop-ios-1-signin-install.png" width="360" alt="GeoPort Desktop Direct iOS Installer"/> |
+
+| Multi-Provider Loopback Tunnel (`sing-box MT` · `WireGuard` · `Self-Contained`) | Wireless 7-Day Refresh On-Device |
+|---|---|
+| ![Multi-Provider Loopback Tunnel](https://geoport.me/images/screenshots/framed/step-loopback.png) | ![Wireless 7-Day Refresh](https://geoport.me/images/screenshots/framed/app-on-device-refresh.png) |
 | **Zero overlapping map pills** + fuel-type/state filters (`AU` = Auto-ON) | **Install & pair over USB or WiFi** from Windows, macOS & Linux |
 
 ---
