@@ -61,7 +61,7 @@
 | :---: | :---: |
 | <img src="https://geoport.me/images/screenshots/v52/v52-fuel.png" width="360" alt="Australian Fuel Finder Unstacked Pills"/> | <img src="https://geoport.me/images/guide/desktop-ios-1-signin-install.png" width="360" alt="GeoPort Desktop Direct iOS Installer"/> |
 
-| Multi-Provider Loopback Tunnel (`sing-box MT` · `WireGuard` · `Self-Contained`) | Wireless 7-Day Refresh On-Device |
+| Multi-Provider Loopback Tunnel (`sing-box MT` · `WireGuard`) | Wireless 7-Day Refresh On-Device |
 |---|---|
 | ![Multi-Provider Loopback Tunnel](https://geoport.me/images/screenshots/framed/step-loopback.png) | ![Wireless 7-Day Refresh](https://geoport.me/images/screenshots/framed/app-on-device-refresh.png) |
 | **Zero overlapping map pills** + fuel-type/state filters (`AU` = Auto-ON) | **Install & pair over USB or WiFi** from Windows, macOS & Linux |
