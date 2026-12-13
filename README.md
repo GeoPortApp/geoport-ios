@@ -16,7 +16,7 @@ Explore the full visual tour at **[geoport.me/whats-new.html](https://geoport.me
 
 1. Install **GeoPort for iOS** in minutes using **GeoPort Desktop `v5.3.1`** over USB or Wi-Fi (recommended, sets up your device pairing automatically), or add our official **1-Tap SideStore Source** (`sidestore://source?url=https://geoport.me/source.json`).
 2. Complete the one-time **Developer Mode** pairing step ([4-Step Visual Setup Guide](https://geoport.me/guide.html)).
-3. Turn on your `10.7.0.1` **Loopback Tunnel** with free **sing-box MT** (1-tap profile, SideStore compatible) or **WireGuard**, unplug, and take GeoPort anywhere in your pocket! ([Loopback Setup Guide](https://geoport.me/guide.html#loopback))
+3. Turn on your `10.7.0.1` **Loopback Tunnel** with official **WireGuard** (1-tap `GeoPort-Loopback.conf` powered by GeoPort's built-in local peer) or your existing `10.7.0.1` split-tunnel VPN, unplug, and take GeoPort anywhere in your pocket! ([Loopback Setup Guide](https://geoport.me/guide.html#loopback))
 
 | Direct Sign & Install (USB or Wi-Fi) | Go Untethered with Loopback Tunnel |
 |---|---|
@@ -24,7 +24,7 @@ Explore the full visual tour at **[geoport.me/whats-new.html](https://geoport.me
 
 ### ✨ Why People Love GeoPort for iOS `v5.2`
 
-- **🛡️ Multi-Provider Loopback Tunnel (`sing-box MT` & `WireGuard`):** 1-tap **`sing-box MT`** `{Default}` setup (runs 24/7 in the background for both GeoPort and SideStore across Wi-Fi and 5G) plus a built-in **`WireGuard`** local peer (`127.0.0.1:51820` with 1-tap tunnel export and scannable QR code).
+- **🛡️ Multi-Provider Loopback Tunnel (`WireGuard` & `10.7.0.1` Split-Tunnel):** Built-in **`WireGuard`** local peer (`127.0.0.1:51820` with 1-tap tunnel export and scannable QR code, `0%` internet traffic captured) plus seamless auto-detection of SideStore's loopback VPN or any compatible `10.7.0.1/32` split-tunnel app.
 - **🎨 Lighter Slate-Navy Look + 14 Custom Color Themes:** Easy-on-the-eyes **Slate-Navy** default palette plus 13 instant Dark, Slate, and Daylight themes (*Emerald Aurora, Cyberpunk, Sunset Amber, Amethyst, Crimson Ops, Ocean Reef, Titanium Gold, Midnight OLED, Soft Slate, Warm Latte, Sakura Blush, Matcha Sage,* and *Pure Light*).
 - **🕹️ Look-Before-You-Leap Joystick Scouting:** Glide your target pin across the map with the 360° joystick to preview distance and travel time **without moving your live GPS until you tap Teleport** (or flip instant live joystick walking on anytime).
 - **⏱️ Adjustable Smart Travel Cooldown:** Automatic distance-based travel timer with **Advisory / Warn First / Off** modes, a **0.5× to 1.5× buffer slider**, and **`-5m` to `+120m` / `Clear`** quick-adjust pills right on the map.
@@ -46,7 +46,7 @@ Explore the full visual tour at **[geoport.me/whats-new.html](https://geoport.me
 |---|---|
 | ![Streamlined iPhone Settings Hub](https://geoport.me/images/screenshots/framed/v52-settings-hub.png) | ![3D Skyline Camera](web-assets/images/screenshots/framed/app-3d-map.png) |
 
-| Multi-Provider Loopback Tunnel (`sing-box MT` · `WireGuard`) | Australian Fuel Finder & On-Device Updates |
+| Multi-Provider Loopback Tunnel (`WireGuard` · `10.7.0.1` Split-Tunnel) | Australian Fuel Finder & On-Device Updates |
 |---|---|
 | ![Multi-Provider Loopback Tunnel](https://geoport.me/images/screenshots/framed/step-loopback.png) | ![Australian Fuel Finder Unstacked Price Pills](https://geoport.me/images/screenshots/framed/v52-fuel.png) |
 
