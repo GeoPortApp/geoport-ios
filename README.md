@@ -14,7 +14,7 @@
 Included at **no extra cost for all active GeoPort PRO members** (and available during an active **Free PRO Trial**; automatically disabled when a trial expires and returns to Free):
 
 - **Accessory-Grade On-Device Virtual GPS + 3D Altitude:** Stream live 4 Hz coordinates and elevation (`-50 m` to `1500 m`) directly on your iPhone with **no computer, no cables, and no VPN tunnel**.
-- **Wireless Desktop Remote Control:** Enable **Allow GeoPort Desktop Remote Control** inside *Settings › Virtual GPS* to draw street routes, search places, and push coordinates wirelessly from **GeoPort Desktop `v6.0.1`** over Wi-Fi.
+- **Wireless Desktop Remote Control:** Enable **Allow GeoPort Desktop Remote Control** inside *Settings › Virtual GPS* to draw street routes, search places, and push coordinates wirelessly from **GeoPort Desktop `v6.0.3`** over Wi-Fi.
 - **Long-Distance Jumps (`> 17 km` / `> 10.5 mi`) with Location Shield (`.mobileconfig`):**
   1. Tap **Install Location Shield (`.mobileconfig`)** once in *Settings › Virtual GPS*, install it via **iOS Settings › Profile Downloaded › Install**, and select **GeoPort Location Shield** under **iOS Settings › General › VPN & Device Management › DNS** *(blocks only Apple's Wi-Fi location lookup, normal internet and Apple Maps directions work untouched)*.
   2. After teleporting farther than `17 km` (`10.5 mi`, automatically matched to your `km/h` or `mph` unit setting), toggle **iOS Settings › Privacy & Security › Location Services** **OFF for 3 seconds → ON** to lock in your new destination immediately.
@@ -23,7 +23,7 @@ Included at **no extra cost for all active GeoPort PRO members** (and available 
 
 ## 🚀 Three Ways to Install GeoPort for iOS
 
-1. **Via GeoPort Desktop `v6.0.1` (Recommended, Windows, macOS, Linux):** Click **Install on iPhone** in the top bar of [GeoPort Desktop](https://geoport.me/) over USB or Wi-Fi.
+1. **Via GeoPort Desktop `v6.0.3` (Recommended, Windows, macOS, Linux):** Click **Install on iPhone** in the top bar of [GeoPort Desktop](https://geoport.me/) over USB or Wi-Fi.
 2. **1-Tap SideStore Source:** Add `sidestore://source?url=https://geoport.me/source.json` in SideStore (with automatic 7-day background wireless refresh).
 3. **Direct `.IPA` Download:** Download the latest signed-ready `.ipa` from [geoport.me/ios.html](https://geoport.me/ios.html#download).
 
