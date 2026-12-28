@@ -13,7 +13,7 @@
 
 Included at **no extra cost for all active GeoPort PRO members** (and available during an active **Free PRO Trial**; automatically disabled when a trial expires and returns to Free):
 
-- **Accessory-Grade On-Device Virtual GPS + 3D Altitude:** Stream live 4 Hz coordinates and elevation (`-50 m` to `1500 m`) directly on your iPhone with **no computer, no cables, and no VPN tunnel**.
+- **Whole-Device On-Device Virtual GPS + 3D Altitude:** Stream live coordinates and elevation (`-50 m` to `1500 m`) directly on your iPhone with **no computer, no cables, and no VPN tunnel**.
 - **Wireless Desktop Remote Control:** Enable **Allow GeoPort Desktop Remote Control** inside *Settings › Virtual GPS* to draw street routes, search places, and push coordinates wirelessly from **GeoPort Desktop `v6.0.4`** over Wi-Fi.
 - **Long-Distance Jumps (`> 17 km` / `> 10.5 mi`) with Location Shield (`.mobileconfig`):**
   1. Tap **Install Location Shield (`.mobileconfig`)** once in *Settings › Virtual GPS*, install it via **iOS Settings › Profile Downloaded › Install**, and select **GeoPort Location Shield** under **iOS Settings › General › VPN & Device Management › DNS** *(blocks only Apple's Wi-Fi location lookup, normal internet and Apple Maps directions work untouched)*.
