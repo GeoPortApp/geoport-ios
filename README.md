@@ -1,39 +1,41 @@
-# GeoPort for iOS `v6.0.1`, Untethered GPS Location Studio & Virtual GPS 🌍📱
+# GeoPort for iOS `v6.0.1` — Untethered GPS Location Studio & Virtual GPS 🌍📱
 
-**100% untethered GPS simulation, GPX street routes, Scheduled Playback, and Experimental On-Device Virtual GPS on iPhone & iPad (iOS 16 to iOS 27+, no jailbreak).**
+**100% untethered GPS exploration, GPX street routes, Lock Screen & Dynamic Island live status, and whole-device Virtual GPS on iPhone & iPad (iOS 16 to iOS 27+, no jailbreak).**
 
 [![GeoPort Website](https://img.shields.io/badge/Website-geoport.me%2Fios-38bdf8?style=for-the-badge)](https://geoport.me/ios.html)
-[![Setup Guide](https://img.shields.io/badge/Setup_Guide-4_Steps_%2B_Virtual_GPS-2dd4bf?style=for-the-badge)](https://geoport.me/guide.html)
+[![Setup Guide](https://img.shields.io/badge/Setup_Guide-Simple_Walkthrough-2dd4bf?style=for-the-badge)](https://geoport.me/guide.html)
 [![Virtual GPS PRO](https://img.shields.io/badge/Virtual_GPS-PRO_%E2%80%A2_Experimental-a855f7?style=for-the-badge)](https://geoport.me/guide.html#virtual-gps)
 [![Discord Community](https://img.shields.io/badge/Discord-Join_Community-818cf8?style=for-the-badge)](https://discord.gg/genRca55Nb)
 
 ---
 
-## 🛰️ New in GeoPort for iOS `v6.0.1`: On-Device Virtual GPS (`PRO • Experimental Release`)
+## ✨ What's New in GeoPort for iOS `v6.0.1 (Build 013)`
 
-Included at **no extra cost for all active GeoPort PRO members** (and available during an active **Free PRO Trial**; automatically disabled when a trial expires and returns to Free):
+- **📱 Dynamic Island & Lock Screen Live Status (`Settings › Lock Screen & Island` • PRO):** See your active simulation status, place name, GPX route progress bar, live speed, ETA, and travel cooldown right on your Lock Screen and Dynamic Island while using other apps. Fully customizable — including **Privacy Mode** to hide your destination on a locked screen, plus quick **Pause** and Face ID–protected **Stop GPS** buttons.
+- **🧭 Guided Simulation Method Chooser:** Clean startup and Settings chooser with one-glance green readiness ticks so switching between **Virtual GPS (PRO)** and **Legacy Simulation** is effortless.
+- **🔒 Rock-Solid Background Hold:** Virtual GPS and GPX route playback stay locked reliably while your iPhone is in your pocket or while you use other apps.
+- **🌍 Smooth Long-Distance Travel & Automatic Real-GPS Recovery:** One-tap Location Shield setup, `'GeoPort Sync'` Apple Shortcut support for city-to-city jumps, and instant restoration of your real indoor location whenever you tap **Stop GPS**.
+- **💚 Built-In Simulation Health Check & Transparent PRO Device List:** Plain-English health check indicators plus a clear slot-by-slot view of your activated iPhones (Desktop computers link free using **0 device slots**).
 
-- **Whole-Device On-Device Virtual GPS + 3D Altitude:** Stream live coordinates and elevation (`-50 m` to `1500 m`) directly on your iPhone with **no computer, no cables, and no VPN tunnel**.
-- **Wireless Desktop Remote Control:** Enable **Allow GeoPort Desktop Remote Control** inside *Settings › Virtual GPS* to draw street routes, search places, and push coordinates wirelessly from **GeoPort Desktop `v6.0.5`** over Wi-Fi.
-- **Long-Distance Jumps (`> 17 km` / `> 10.5 mi`) with Location Shield (`.mobileconfig`):**
-  1. Tap **Install Location Shield (`.mobileconfig`)** once in *Settings › Virtual GPS*, install it via **iOS Settings › Profile Downloaded › Install**, and select **GeoPort Location Shield** under **iOS Settings › General › VPN & Device Management › DNS** *(blocks only Apple's Wi-Fi location lookup, normal internet and Apple Maps directions work untouched)*.
-  2. After teleporting farther than `17 km` (`10.5 mi`, automatically matched to your `km/h` or `mph` unit setting), toggle **iOS Settings › Privacy & Security › Location Services** **OFF for 3 seconds → ON** to lock in your new destination immediately.
-
----
-
-## 🚀 Three Ways to Install GeoPort for iOS
-
-1. **Via GeoPort Desktop `v6.0.5` (Recommended, Windows, macOS, Linux):** Click **Install on iPhone** in the top bar of [GeoPort Desktop](https://geoport.me/) over USB or Wi-Fi.
-2. **1-Tap SideStore Source:** Add `sidestore://source?url=https://geoport.me/source.json` in SideStore (with automatic 7-day background wireless refresh).
-3. **Direct `.IPA` Download:** Download the latest signed-ready `.ipa` from [geoport.me/ios.html](https://geoport.me/ios.html#download).
+| Lock Screen & Dynamic Island Live Status | Settings › Lock Screen & Island | Guided Simulation Method Chooser |
+|---|---|---|
+| ![Lock Screen and Dynamic Island](https://geoport.me/images/screenshots/framed/framed-v601-lockscreen-activity.png) | ![Lock Screen and Island Settings](https://geoport.me/images/screenshots/framed/framed-v601-lockscreen-settings.png) | ![iOS Simulation Chooser](https://geoport.me/images/screenshots/framed/framed-v601-sim-chooser.png) |
 
 ---
 
-## ✨ Core Features
+## 🧭 Two Simple Simulation Modes on iPhone
 
-- **🗺️ Look-Before-You-Leap Pin Preview & Smart Travel Cooldown:** Tap anywhere or open any `geoport://` deep link without moving your live GPS until you tap **Teleport**.
-- **🛣️ Instant Street-Snapped Multi-Waypoint Routes & GPX Import/Export:** Fast street routing with automatic OpenStreetMap failover, closed-loop & ping-pong modes, real OSM traffic lights, and posted road speed limit pacing (`km/h` & `mph`).
-- **📅 Scheduled Route Playback (PRO):** Run recurring routes automatically with natural human pace, lane-drift, and start-time variability.
-- **🎨 14 Themes, 112+ Global Hotspots, AU Fuel Finder & 20 Built-In Languages** (*English, Español, Português, Français, Deutsch, Italiano, Nederlands, Polski, Русский, Türkçe, العربية, हिन्दी, ไทย, Tiếng Việt, Bahasa Indonesia, Bahasa Melayu, 日本語, 한국어, 简体中文, 繁體中文*).
+1. **🛰️ Virtual GPS (`PRO • Experimental Release`):** System-wide, whole-device simulation directly on your iPhone — acts like an external GPS receiver across every app, needs no computer or VPN tunnel, and is much harder for apps to detect *(included with all GeoPort PRO passes and unlocked during the 3-Day Free PRO Trial)*.
+2. **🔌 Legacy Simulation (`Free & PRO`):** Traditional Developer Mode software simulation for quick everyday map testing.
 
-Full visual walkthrough & Virtual GPS instructions: **[geoport.me/guide.html](https://geoport.me/guide.html)**.
+*(Using a computer too? Pair wirelessly with **GeoPort Desktop `v6.0.6`** in **Remote Control** mode to draw routes and steer from your PC or Mac while your iPhone runs Virtual GPS!)*
+
+---
+
+## 🚀 Three Easy Ways to Install
+
+1. **Via GeoPort Desktop `v6.0.6` (Recommended — Windows, macOS, Linux):** Click **Install on iPhone** in the top bar of [GeoPort Desktop](https://geoport.me/) over USB or Wi-Fi.
+2. **1-Tap SideStore Source:** Add `sidestore://source?url=https://geoport.me/source.json` in SideStore *(tip: keep App Extensions enabled so Dynamic Island & Lock Screen Live Activities are active!)*.
+3. **Direct `.IPA` Download:** Grab the latest `.ipa` from [geoport.me/ios.html](https://geoport.me/ios.html#download).
+
+Full visual walkthrough & setup instructions: **[geoport.me/guide.html](https://geoport.me/guide.html)**.
