@@ -9,7 +9,7 @@
 
 ---
 
-## ✨ What's New in GeoPort for iOS `v6.0.1 (Build 016)`
+## ✨ What's New in GeoPort for iOS `v6.0.1 (Build 017)`
 
 - **📲 Walk-Out-the-Door Desktop ↔ iPhone Hand-Off (`PRO`):** Explore on your big computer screen with **GeoPort Desktop `v6.0.7`**, then click **Hand Off to iOS** when leaving home — your iPhone seamlessly keeps your exact location active in your pocket! Includes a **Keep Location if Desktop Disconnects** switch so you decide whether walking out of Wi-Fi (or your computer going to sleep) automatically hands off to your iPhone or stops Virtual GPS and restores your real location.
 - **📱 Dynamic Island & Lock Screen Live Sync (`Settings › Lock Screen & Island` • PRO):** Crisp **`Active`** and **`Remote`** badges on your map, Lock Screen, and Dynamic Island — automatically updating your live city/neighborhood name even when steering wirelessly from your computer, plus **Privacy Mode** and quick **Pause** / Face ID–protected **Stop GPS** controls.
