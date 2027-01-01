@@ -9,9 +9,9 @@
 
 ---
 
-## ✨ What's New in GeoPort for iOS `v6.0.1 (Build 017)`
+## ✨ What's New in GeoPort for iOS `v6.0.1 (Build 019)`
 
-- **📲 Walk-Out-the-Door Desktop ↔ iPhone Hand-Off (`PRO`):** Explore on your big computer screen with **GeoPort Desktop `v6.0.7`**, then click **Hand Off to iOS** when leaving home — your iPhone seamlessly keeps your exact location active in your pocket! Includes a **Keep Location if Desktop Disconnects** switch so you decide whether walking out of Wi-Fi (or your computer going to sleep) automatically hands off to your iPhone or stops Virtual GPS and restores your real location.
+- **📲 Walk-Out-the-Door Desktop ↔ iPhone Hand-Off (`PRO`):** Explore on your big computer screen with **GeoPort Desktop `v6.0.8`**, then click **Hand Off to iOS** when leaving home — your iPhone seamlessly keeps your exact location active in your pocket! Includes a **Keep Location if Desktop Disconnects** switch so you decide whether walking out of Wi-Fi (or your computer going to sleep) automatically hands off to your iPhone or stops Virtual GPS and restores your real location.
 - **📱 Dynamic Island & Lock Screen Live Sync (`Settings › Lock Screen & Island` • PRO):** Crisp **`Active`** and **`Remote`** badges on your map, Lock Screen, and Dynamic Island — automatically updating your live city/neighborhood name even when steering wirelessly from your computer, plus **Privacy Mode** and quick **Pause** / Face ID–protected **Stop GPS** controls.
 - **🔒 All-Night Background Stability & Effortless Pairing:** Reliable overnight location holding when using both Desktop and iPhone on your PRO pass, streamlined Settings layout, and one-tap **Paste Pairing File** + smoother iCloud / Files selection across every iOS version for Free Legacy Mode setups.
 
@@ -26,13 +26,13 @@
 1. **🛰️ Virtual GPS (`PRO • Experimental Release`):** System-wide, whole-device simulation directly on your iPhone — acts like an external GPS receiver across every app, needs no computer or VPN tunnel, and is much harder for apps to detect *(included with all GeoPort PRO passes and unlocked during the 3-Day Free PRO Trial)*.
 2. **🔌 Legacy Simulation (`Free & PRO`):** Traditional Developer Mode software simulation for quick everyday map testing.
 
-*(Using a computer too? Pair wirelessly with **GeoPort Desktop `v6.0.7`** in **Remote Control** mode to draw routes and steer from your PC or Mac, then hand off to your iPhone in one click when you head out!)*
+*(Using a computer too? Pair wirelessly with **GeoPort Desktop `v6.0.8`** in **Remote Control** mode to draw routes and steer from your PC or Mac, then hand off to your iPhone in one click when you head out!)*
 
 ---
 
 ## 🚀 Three Easy Ways to Install
 
-1. **Via GeoPort Desktop `v6.0.7` (Recommended — Windows, macOS, Linux):** Click **Install on iPhone** in the top bar of [GeoPort Desktop](https://geoport.me/) over USB or Wi-Fi.
+1. **Via GeoPort Desktop `v6.0.8` (Recommended — Windows, macOS, Linux):** Click **Install on iPhone** in the top bar of [GeoPort Desktop](https://geoport.me/) over USB or Wi-Fi.
 2. **1-Tap SideStore Source:** Add `sidestore://source?url=https://geoport.me/source.json` in SideStore *(tip: keep App Extensions enabled so Dynamic Island & Lock Screen Live Activities are active!)*.
 3. **Direct `.IPA` Download:** Grab the latest `.ipa` from [geoport.me/ios.html](https://geoport.me/ios.html#download).
 
